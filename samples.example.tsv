@@ -1,0 +1,14 @@
+# Sample sheet for run_domain_calling.sh --sampleFile (tab-separated).
+# Header columns (any order): bam  sample  replicate
+# - bam:       BAM file name, looked up in BamFiles/ (BAM_DIR in config.sh);
+#              '.bam' may be left off. A path containing '/' is used as given,
+#              relative to the directory you run from.
+# - sample:    replicates with the same name are combined into
+#              DomainCalls/FinalDomains/Consensus/<sample>.consensus.bed
+#              (letters, digits, '.', '_', '-' only)
+# - replicate: replicate number (or label), unique within a sample
+bam	sample	replicate
+Ctrl_K27me3_R1_NoDupSorted_BowT.bam	Ctrl_K27me3	1
+Ctrl_K27me3_R2_NoDupSorted_BowT.bam	Ctrl_K27me3	2
+Treated_K27me3_R1_NoDupSorted_BowT	Treated_K27me3	1
+Treated_K27me3_R2_NoDupSorted_BowT	Treated_K27me3	2

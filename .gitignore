@@ -1,0 +1,29 @@
+# Sample sheets: kept on this PC only (the example is included)
+/*.tsv
+!/samples.example.tsv
+/sample_sheets/
+
+# Sequencing data
+*.fastq
+*.fastq.gz
+*.bam
+*.bai
+*.bw
+
+# Pipeline outputs, if it is ever run from this folder
+/BamFiles/
+/DomainCalls/
+*.log
+
+# Keys and credentials
+*.pem
+*.key
+.env
+
+# Editors and operating systems
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+.DS_Store
+Thumbs.db
